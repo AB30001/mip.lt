@@ -1,6 +1,6 @@
 ---
-title: "Nepertraukiamo maitinimo šaltinis (UPS): kaip išsirinkti kompiuteriui ir katilui"
-description: "Kaip išsirinkti nepertraukiamo maitinimo šaltinį kompiuteriui, maršrutizatoriui ar šildymo katilui: UPS tipai, VA ir vatai, gryna sinusoidė, baterijos ir veikimo laikas."
+title: "Nepertraukiamo maitinimo šaltinis: kaip išsirinkti UPS namams"
+description: "Kaip išsirinkti UPS kompiuteriui, maršrutizatoriui ar katilui: tipai, VA ir vatai, gryna sinusoidė, baterijos ir realus veikimo laikas."
 author: "Tommy P"
 publishedAt: 2026-12-10T08:00:00.000Z
 tags: ["UPS", "elektros tiekimas", "kompiuteriai", "namų technika", "pirkimo gidas"]
