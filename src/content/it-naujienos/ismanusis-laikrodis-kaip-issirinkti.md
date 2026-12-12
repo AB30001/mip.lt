@@ -42,7 +42,7 @@ Visai kita kategorija – Garmin. Pavyzdžiui, Garmin Venu 4 išmaniojo laikrod�
 
 Jei laikrodį norite nešioti ir naktį miego stebėjimui, ilgesnė baterija tampa labai svarbi. Kitaip tektų ieškoti laiko krovimui, pavyzdžiui, ryte prie kavos.
 
-Svarbus ir krovimo greitis. Naujesni Apple ir Samsung modeliai greituoju krovikliu per pusvalandį pasikrauna didžiąja dalimi, todėl trumpa baterija tampa mažesne bėda, jei turite aiškų krovimo įprotį.
+Svarbus ir krovimo greitis. Naujesni modeliai su greituoju krovimu per pusvalandį atgauna didelę dalį įkrovos, pavyzdžiui, Apple savo naujiems laikrodžiams nurodo iki 80 proc. per maždaug 30 minučių, todėl trumpa baterija tampa mažesne bėda, jei turite aiškų krovimo įprotį.
 
 ## Ekranas, korpusas ir valdymas
 
