@@ -40,6 +40,8 @@ Kad laikrodis veiktų be telefono šalia, jam reikia mobiliojo ryšio. Dauguma �
 
 Lietuvoje vaikiškam laikrodžiui reikia atskiros SIM kortelės su mokėjimo planu. Prieš pirkdami pasitikrinkite, ar laikrodis priima įprastą nano SIM ar eSIM ir ar jūsų operatorius tokią kortelę laikrodžiui suteikia. Kaip veikia elektroninė SIM, paaiškinome straipsnyje apie [eSIM ir USB-C](/it-naujienos/esim-ir-usb-c-ka-turi-zinoti-telefono-naudotojas).
 
+Didelio duomenų kiekio laikrodžiui paprastai nereikia. Jis daugiausia siunčia vietos koordinates, balso žinutes ir trumpus pranešimus, tad dažniausiai užtenka nebrangaus plano, nebent vaikas dažnai skambins vaizdo skambučiais, kurie duomenų sunaudoja kur kas daugiau.
+
 Išmanusis laikrodis su atsiliepimo funkcija leidžia vaikui atsiliepti į skambutį vienu mygtuko paspaudimu. Daugelyje modelių tėvai gali nustatyti, kad laikrodis priimtų skambučius tik iš patvirtintų numerių.
 
 Tai bene svarbiausias nustatymas. Kai įjungtas toks baltasis sąrašas, nepažįstamas numeris tiesiog neprisiskambins, o vaikas negaus reklaminių ar sukčių skambučių.
