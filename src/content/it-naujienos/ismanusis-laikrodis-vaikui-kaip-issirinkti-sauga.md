@@ -1,6 +1,6 @@
 ---
 title: "Išmanusis laikrodis vaikui: kaip išsirinkti saugų modelį"
-description: "Kaip išsirinkti išmanųjį laikrodį vaikui ar paaugliui: GPS, SIM kortelė, skambučiai ir atsiliepimo funkcija, SOS mygtukas, baterija, duomenų saugumas ir kainos Lietuvoje."
+description: "Kaip išsirinkti išmanųjį laikrodį vaikui: GPS, SIM kortelė, skambučiai, SOS mygtukas, baterija, duomenų saugumas ir kainos Lietuvoje."
 author: "Tommy P"
 publishedAt: 2026-12-13T08:00:00.000Z
 tags: ["išmanusis laikrodis", "vaikams", "GPS", "duomenų saugumas", "pirkimo gidas"]
