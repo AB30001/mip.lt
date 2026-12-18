@@ -1,5 +1,5 @@
 ---
-title: "HP, Lenovo, Asus ar Apple: kurį nešiojamą kompiuterį rinktis darbui"
+title: "HP, Lenovo, Asus ar Apple: kurį kompiuterį rinktis darbui"
 description: "HP, Lenovo, Asus ir Apple nešiojamų kompiuterių palyginimas darbui: verslo ir namų serijos, klaviatūros, baterija, garantija Lietuvoje ir kurį pasirinkti."
 author: "Tommy P"
 publishedAt: 2026-12-18T08:00:00.000Z
