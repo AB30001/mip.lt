@@ -1,6 +1,6 @@
 ---
 title: "Mano IP adresas: kaip sužinoti savo IPv4 ir IPv6 adresą"
-description: "Kaip greitai patikrinti, koks mano IP adresas naršyklėje, Windows, macOS, Android ir iPhone įrenginiuose, kuo skiriasi IPv4 nuo IPv6 ir ką daryti dėl CGNAT."
+description: "Kaip sužinoti, koks mano IP adresas naršyklėje, Windows, macOS, Android ir iPhone įrenginiuose, kuo skiriasi IPv4 nuo IPv6 ir ką lemia CGNAT."
 author: "Tommy P"
 publishedAt: 2026-12-21T08:00:00.000Z
 tags: ["IP adresas", "IPv4", "IPv6", "tinklo nustatymai"]
