@@ -1,5 +1,5 @@
 ---
-title: "Naudotos vaizdo plokštės iš Skelbiu.lt: kaip patikrinti ir ką rinktis"
+title: "Vaizdo plokštės Skelbiu.lt: kaip patikrinti ir ką rinktis"
 description: "Kaip saugiai pirkti naudotą vaizdo plokštę per Skelbiu.lt: NVIDIA ir AMD modelių palyginimas, kainos, patikra su GPU-Z ir FurMark bei garantija."
 author: "Tommy P"
 publishedAt: 2026-12-24T08:00:00.000Z
