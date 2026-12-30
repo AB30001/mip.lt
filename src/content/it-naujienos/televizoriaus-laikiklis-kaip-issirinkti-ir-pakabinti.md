@@ -1,6 +1,6 @@
 ---
-title: "Televizoriaus laikiklis: kaip išsirinkti ir saugiai pakabinti ant sienos"
-description: "Kaip išsirinkti televizorių laikiklius: VESA standartas, svoris, fiksuoti, pakreipiami ir pasukami modeliai, sienų tipai, aukštis ir kolonėlės po televizoriumi."
+title: "Televizoriaus laikiklis: kaip išsirinkti ir saugiai pakabinti"
+description: "Kaip išsirinkti televizoriaus laikiklį: VESA dydis, svoris, fiksuoti, pakreipiami ir pasukami modeliai, sienos tipas ir tinkamas aukštis."
 author: "Tommy P"
 publishedAt: 2026-12-30T08:00:00.000Z
 tags: ["televizoriai", "televizorių laikikliai", "VESA", "namų elektronika"]
